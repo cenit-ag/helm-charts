@@ -4,6 +4,7 @@ Release Notes for `cenit-ag/helm-charts/sm`
 <!-- TOC -->
 
 - [Release Notes for `cenit-ag/helm-charts/sm`](#release-notes-for-cenit-aghelm-chartssm)
+- [v3.0.0](#v300)
 - [v2.2.0](#v220)
 - [v2.1.0](#v210)
 - [v2.0.7](#v207)
