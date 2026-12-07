@@ -29,6 +29,15 @@ Release Notes for `cenit-ag/helm-charts/sm`
 
 <!-- /TOC -->
 
+# v3.0.0
+
+- BREAKING CHANGE!
+  Starting with version 5.7.0.0-005 and 5.8.0.0-002 the readiness and lifeness probes
+  access a new endpoint (/healthz). Because of technical reasons the ednpoint used
+  before can no longer be used by these probes.
+  You cannot use the older charts with the newer product versions and you cannot use
+  the older charts with the newer product versions!
+
 # v2.2.0
 
 - Typo fixed: `limit` vs/ `limits` in resources.
