@@ -4,6 +4,7 @@ Release Notes for `cenit-ag/helm-charts/sm`
 <!-- TOC -->
 
 - [Release Notes for `cenit-ag/helm-charts/sm`](#release-notes-for-cenit-aghelm-chartssm)
+- [v3.1.0](#v310)
 - [v3.0.0](#v300)
 - [v2.2.0](#v220)
 - [v2.1.0](#v210)
@@ -28,6 +29,13 @@ Release Notes for `cenit-ag/helm-charts/sm`
 - [v1.1.2](#v112)
 
 <!-- /TOC -->
+
+# v3.1.0
+
+- New feature: It is now possible and almost ever necessary to add a keystore
+  for the server and the agent component that contains the certificate used by
+  the webserver.
+  By that e.g. subject alternative names can be defined, too.
 
 # v3.0.0
 
